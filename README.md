@@ -328,9 +328,3 @@ This project demonstrates the fundamental operations involved in preparing a dat
 By manually performing imputation, categorical encoding, numerical scaling, and array combination, the project helps develop a clearer understanding of how preprocessing works internally.
 
 Although pipelines are generally more maintainable for larger projects, understanding manual preprocessing is valuable because it builds the foundation needed to use Scikit-learn's advanced preprocessing tools effectively.
-
----
-
-**Author:** [Mani Ratan](https://github.com/mani787060)
-
-**Repository:** [ML Without Using Pipeline – Titanic](https://github.com/mani787060/ML-Without-Using-Pipeline-Titanic)
