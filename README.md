@@ -1,4 +1,4 @@
-# 🚢 Machine Learning Without Using Pipelines – Titanic Dataset
+# Machine Learning Without Using Pipelines – Titanic Dataset
 
 ![Python](https://img.shields.io/badge/Python-3.9+-blue)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Preprocessing-orange)
@@ -13,7 +13,7 @@ The main objective is to understand what happens behind the scenes when preproce
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 Machine Learning models generally require numerical and properly prepared input data. However, real-world datasets often contain missing values, categorical variables, irrelevant columns, and features with different numerical scales.
 
@@ -37,7 +37,7 @@ The project focuses on understanding:
 
 ---
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Understand the complete Machine Learning preprocessing workflow.
 - Learn manual handling of numerical and categorical features.
@@ -51,7 +51,7 @@ The project focuses on understanding:
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```text
 ML-Without-Using-Pipeline-Titanic/
@@ -63,7 +63,7 @@ ML-Without-Using-Pipeline-Titanic/
 
 ---
 
-## 📊 Dataset Information
+## Dataset Information
 
 **Dataset:** `Titanic-Dataset.csv`
 
@@ -94,7 +94,7 @@ The notebook focuses on selected features for demonstrating manual preprocessing
 
 ---
 
-## ⚙️ Manual Preprocessing Workflow
+## Manual Preprocessing Workflow
 
 ### 1. Data Cleaning and Feature Selection
 
@@ -187,7 +187,7 @@ The important learning objective is understanding how the prepared feature matri
 
 ---
 
-## 🧠 Core Concepts Explained
+## Core Concepts Explained
 
 | Concept | Purpose |
 |---|---|
@@ -202,7 +202,7 @@ The important learning objective is understanding how the prepared feature matri
 
 ---
 
-## ⚠️ Challenges of Manual Preprocessing
+## Challenges of Manual Preprocessing
 
 Manual preprocessing is useful for learning, but it introduces several maintenance challenges.
 
@@ -230,7 +230,7 @@ These challenges explain why Scikit-learn provides reusable tools such as `Pipel
 
 ---
 
-## 🔍 Manual Preprocessing vs Pipeline
+## Manual Preprocessing vs Pipeline
 
 | Aspect | Manual Preprocessing | Pipeline |
 |---|---|---|
@@ -245,7 +245,7 @@ These challenges explain why Scikit-learn provides reusable tools such as `Pipel
 
 ---
 
-## 💻 Technologies Used
+## Technologies Used
 
 - **Python** – Programming language
 - **Pandas** – Data manipulation and analysis
@@ -263,7 +263,7 @@ These challenges explain why Scikit-learn provides reusable tools such as `Pipel
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Clone the Repository
 
@@ -293,7 +293,7 @@ Open the Titanic notebook and execute the cells sequentially to understand each 
 
 ---
 
-## 📚 Key Learning Outcomes
+## Key Learning Outcomes
 
 By completing this project, you can understand:
 
@@ -308,7 +308,7 @@ By completing this project, you can understand:
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 
 Possible extensions to this project include:
 
@@ -321,7 +321,7 @@ Possible extensions to this project include:
 
 ---
 
-## 🧠 Conclusion
+## Conclusion
 
 This project demonstrates the fundamental operations involved in preparing a dataset for Machine Learning without relying on automated pipeline orchestration.
 
